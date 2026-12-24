@@ -6,7 +6,7 @@ The agent can *propose*. Only a human can *approve*. Every call is audited, and 
 
 ![One tool call, three paths](images/approval-flow.png)
 
-> Companion code for the tutorial: [Let Your AI Agent Propose, Not Commit](TUTORIAL-URL-HERE)
+> Companion code for the tutorial: [Let Your AI Agent Propose, Not Commit](https://dev.to/abhishek0589/let-your-ai-agent-propose-not-commit-approval-gates-audit-logs-and-rollback-for-mcp-tools-1o6j)
 > The warehouse, SKUs and suppliers are fictional. No real systems or data.
 
 ## What it does
